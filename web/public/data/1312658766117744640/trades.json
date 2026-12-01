@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-11-29T21:02:04.104467+00:00",
+  "generated_at": "2026-12-01T03:22:19.662782+00:00",
   "league_id": "1312658766117744640",
   "league_name": "THE Berg Dynasty League ",
   "trades": [
+    {
+      "trade_id": "1432937213586329600",
+      "date": "2026-11-30",
+      "season": "2026",
+      "summary": "Tre Tucker, Christian Watson, 2027 Round 2 (Dick The Birthday Boy), 2028 Round 4 (Dick The Birthday Boy), 2027 Round 2 (This Team is Hopeless.)",
+      "teams": [
+        "Dick The Birthday Boy",
+        "This Team is Hopeless."
+      ]
+    },
     {
       "trade_id": "1405962746821902336",
       "date": "2026-09-16",
